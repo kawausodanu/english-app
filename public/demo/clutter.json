@@ -1,0 +1,44 @@
+{
+  "definition": {
+    "word": "clutter",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "translation": "散らかった物、雑然とした状態",
+        "nuance": "物が多く、片付いていない場所や状態を指します。"
+      },
+      {
+        "part_of_speech": "verb",
+        "translation": "散らかす、ごちゃごちゃにする",
+        "nuance": "物や情報が場所や画面を埋め、使いづらくすることです。"
+      }
+    ],
+    "examples": [
+      {
+        "english": "I need to clear the clutter from my desk.",
+        "japanese": "机の上の散らかった物を片付けないと。"
+      },
+      {
+        "english": "Don't let old photos clutter your phone.",
+        "japanese": "古い写真でスマホの中をごちゃごちゃにしないでね。"
+      },
+      {
+        "english": "There's too much clutter in the living room.",
+        "japanese": "リビングに物が散らかりすぎている。"
+      }
+    ],
+    "collocations": [
+      { "english": "clear the clutter", "japanese": "散らかった物を片付ける" },
+      { "english": "reduce clutter", "japanese": "物を減らして整理する" },
+      { "english": "digital clutter", "japanese": "デジタル上の不要な情報やファイル" }
+    ]
+  },
+  "images": [
+    { "title": "本や紙が散らかった机", "thumbnailUrl": "./demo/clutter-1.webp", "sourceUrl": "./demo/clutter-1.webp" },
+    { "title": "おもちゃが散らかったリビング", "thumbnailUrl": "./demo/clutter-2.webp", "sourceUrl": "./demo/clutter-2.webp" },
+    { "title": "小物が雑然と入った引き出し", "thumbnailUrl": "./demo/clutter-3.webp", "sourceUrl": "./demo/clutter-3.webp" },
+    { "title": "紙や文房具でいっぱいのカウンター", "thumbnailUrl": "./demo/clutter-4.webp", "sourceUrl": "./demo/clutter-4.webp" },
+    { "title": "本と箱が積もった収納スペース", "thumbnailUrl": "./demo/clutter-5.webp", "sourceUrl": "./demo/clutter-5.webp" },
+    { "title": "布や道具が広がった作業机", "thumbnailUrl": "./demo/clutter-6.webp", "sourceUrl": "./demo/clutter-6.webp" }
+  ]
+}
